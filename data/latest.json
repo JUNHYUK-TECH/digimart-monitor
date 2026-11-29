@@ -1,31 +1,52 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-11-28T21:05:24.402341+00:00",
-  "last_attempt_at": "2026-11-28T21:05:24.402341+00:00",
-  "last_success_at": "2026-11-28T21:05:24.402341+00:00",
+  "checked_at": "2026-11-29T02:20:14.000300+00:00",
+  "last_attempt_at": "2026-11-29T02:20:14.000300+00:00",
+  "last_success_at": "2026-11-29T02:20:14.000300+00:00",
   "baseline": false,
   "new": [
     {
-      "id": "DS10910322",
-      "title": "Gibson L-00 Original Ebony",
+      "id": "DS10910399",
+      "title": "Fender【クロサワ楽器限定モデル】Limited Edition American Professional Classic Stratocaster Mystic Ice Blue",
+      "price": 198000,
+      "url": "https://www.digimart.net/cat01/shop5389/DS10910399/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10910388",
+      "title": "Gibson Custom Shop製 SJ-200 Murphy Lab Light Aged セール期間限定価格",
+      "price": 798000,
+      "url": "https://www.digimart.net/cat02/shop4682/DS10910388/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10910386",
+      "title": "Fender Custom Shop Eric Clapton model 初期型 セール期間限定価格",
+      "price": 448000,
+      "url": "https://www.digimart.net/cat01/shop4682/DS10910386/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10910377",
+      "title": "Fender【中古】 エレキベース Fender American Performer ムスタングベース Arctic White 2021年製 US製",
+      "price": 158000,
+      "url": "https://www.digimart.net/cat03/shop1000/DS10910377/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10910373",
+      "title": "Gibson【中古】 エレキギター Gibson Les Paul Traditional Plus Iced Tea 2009年製 ギブソン",
       "price": 258000,
-      "url": "https://www.digimart.net/cat02/shop4943/DS10910322/",
+      "url": "https://www.digimart.net/cat01/shop1000/DS10910373/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10910321",
-      "title": "Gibson Historic Collection Southern Jumbo",
-      "price": 298000,
-      "url": "https://www.digimart.net/cat02/shop4943/DS10910321/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10909531",
-      "title": "Gibson J-45 Standard with HiFi DNA, Vintage Sunburst",
-      "price": 465300,
-      "url": "https://www.digimart.net/cat02/shop5322/DS10909531/",
-      "keyword": "Gibson"
+      "id": "DS10910037",
+      "title": "Paul Reed Smith(PRS)サンタナ1 Santana I Santana Yellow サンタナイエロー 1998年製",
+      "price": 710000,
+      "url": "https://www.digimart.net/cat01/shop4950/DS10910037/",
+      "keyword": "PRS"
     }
   ],
   "errors": [],
@@ -33,9 +54,9 @@
     "combined": {
       "product_ids": 104,
       "parsed": 104,
-      "qualifying": 59
+      "qualifying": 64
     }
   },
-  "collected": 59,
-  "seen_count": 8074
+  "collected": 64,
+  "seen_count": 8080
 }
