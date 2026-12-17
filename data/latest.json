@@ -1,37 +1,23 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-12-17T19:08:25.154235+00:00",
-  "last_attempt_at": "2026-12-17T19:08:25.154235+00:00",
-  "last_success_at": "2026-12-17T19:08:25.154235+00:00",
+  "checked_at": "2026-12-17T22:54:55.264610+00:00",
+  "last_attempt_at": "2026-12-17T22:54:55.264610+00:00",
+  "last_success_at": "2026-12-17T22:54:55.264610+00:00",
   "baseline": false,
   "new": [
     {
-      "id": "DS10954642",
-      "title": "Fender American Professional II Jazzmaster",
-      "price": 228000,
-      "url": "https://www.digimart.net/cat01/shop3740/DS10954642/",
-      "keyword": "Fender"
+      "id": "DS10954644",
+      "title": "Gibson Custom Shop 1956 Les Paul Goldtop Reissue",
+      "price": 528000,
+      "url": "https://www.digimart.net/cat01/shop3740/DS10954644/",
+      "keyword": "Gibson"
     },
     {
-      "id": "DS10954641",
-      "title": "Paul Reed Smith(PRS)SE Silver Sky",
-      "price": 118000,
-      "url": "https://www.digimart.net/cat01/shop3740/DS10954641/",
-      "keyword": "PRS"
-    },
-    {
-      "id": "DS10954638",
-      "title": "Fender Custom Shop Master Built Series Custom Stratocaster HSS/FRT NOS Built by Dennis Galuszka Caribbean Blue Trans",
-      "price": 898000,
-      "url": "https://www.digimart.net/cat01/shop4943/DS10954638/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10954450",
-      "title": "Gibson Custom Shop SG Standerd Reissue VOS FC",
-      "price": 354200,
-      "url": "https://www.digimart.net/cat01/shop4360/DS10954450/",
+      "id": "DS10954643",
+      "title": "Gibson Custom Shop Murphy Lab 1958 Les Paul Standard Light Aged",
+      "price": 858000,
+      "url": "https://www.digimart.net/cat01/shop3740/DS10954643/",
       "keyword": "Gibson"
     }
   ],
@@ -44,5 +30,5 @@
     }
   },
   "collected": 81,
-  "seen_count": 9199
+  "seen_count": 9201
 }
