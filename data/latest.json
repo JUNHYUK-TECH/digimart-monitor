@@ -1,24 +1,59 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-12-17T22:54:55.264610+00:00",
-  "last_attempt_at": "2026-12-17T22:54:55.264610+00:00",
-  "last_success_at": "2026-12-17T22:54:55.264610+00:00",
+  "checked_at": "2026-12-18T02:30:47.627145+00:00",
+  "last_attempt_at": "2026-12-18T02:30:47.627145+00:00",
+  "last_success_at": "2026-12-18T02:30:47.627145+00:00",
   "baseline": false,
   "new": [
     {
-      "id": "DS10954644",
-      "title": "Gibson Custom Shop 1956 Les Paul Goldtop Reissue",
-      "price": 528000,
-      "url": "https://www.digimart.net/cat01/shop3740/DS10954644/",
+      "id": "DS10954733",
+      "title": "Gibson J-45 Standard / 2014",
+      "price": 218000,
+      "url": "https://www.digimart.net/cat02/shop5031/DS10954733/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10954643",
-      "title": "Gibson Custom Shop Murphy Lab 1958 Les Paul Standard Light Aged",
-      "price": 858000,
-      "url": "https://www.digimart.net/cat01/shop3740/DS10954643/",
+      "id": "DS10954713",
+      "title": "Gibson Custom Shop Murphy Lab 1958 Les Paul Standard Ultra Light Aged Golden Poppy Burst / 2023",
+      "price": 698000,
+      "url": "https://www.digimart.net/cat01/shop5031/DS10954713/",
       "keyword": "Gibson"
+    },
+    {
+      "id": "DS10954711",
+      "title": "Fender Custom Shop 50's Stratocaster Lush Closet Classic Mercedes Blue / 2025",
+      "price": 550000,
+      "url": "https://www.digimart.net/cat01/shop5031/DS10954711/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10954707",
+      "title": "Gibson Les Paul Classic Plus \"Yamano Limited Edition\" Heritage Cherry Sunburst / 2000",
+      "price": 298000,
+      "url": "https://www.digimart.net/cat01/shop5031/DS10954707/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10953806",
+      "title": "Fender American Vintage '62 Custom Telecaster",
+      "price": 351800,
+      "url": "https://www.digimart.net/cat01/shop4846/DS10953806/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10954697",
+      "title": "Gibson Earl Scruggs Standard 1999",
+      "price": 550000,
+      "url": "https://www.digimart.net/cat02/shop5032/DS10954697/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10954688",
+      "title": "Fender Custom Shop 1951 Nocaster Relic",
+      "price": 495000,
+      "url": "https://www.digimart.net/cat01/shop3880/DS10954688/",
+      "keyword": "Fender"
     }
   ],
   "errors": [],
@@ -26,9 +61,9 @@
     "combined": {
       "product_ids": 105,
       "parsed": 105,
-      "qualifying": 81
+      "qualifying": 80
     }
   },
-  "collected": 81,
-  "seen_count": 9201
+  "collected": 80,
+  "seen_count": 9208
 }
