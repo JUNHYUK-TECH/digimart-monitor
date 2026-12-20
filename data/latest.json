@@ -1,87 +1,45 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-12-19T22:20:34.557089+00:00",
-  "last_attempt_at": "2026-12-19T22:20:34.557089+00:00",
-  "last_success_at": "2026-12-19T22:20:34.557089+00:00",
+  "checked_at": "2026-12-20T01:12:27.975068+00:00",
+  "last_attempt_at": "2026-12-20T01:12:27.975068+00:00",
+  "last_success_at": "2026-12-20T01:12:27.975068+00:00",
   "baseline": false,
   "new": [
     {
-      "id": "DS10957117",
-      "title": "Fender Custom Shop Limited Edition Master Design 1955 Telecaster Relic 2006 White Blonde w/Ron Ellis PU \"Chris Fleming\"",
-      "price": 698000,
-      "url": "https://www.digimart.net/cat01/shop5028/DS10957117/",
+      "id": "DS10959190",
+      "title": "Gibson Gibson 1959 PAF Reissue Set",
+      "price": 116600,
+      "url": "https://www.digimart.net/cat15/shop4670/DS10959190/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10959189",
+      "title": "Gibson Gibson 1958 PAF Reissue Set",
+      "price": 116600,
+      "url": "https://www.digimart.net/cat15/shop4670/DS10959189/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10959188",
+      "title": "Gibson Gibson 1957 PAF Reissue Set",
+      "price": 116600,
+      "url": "https://www.digimart.net/cat15/shop4670/DS10959188/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10959178",
+      "title": "Gibson Custom Shop KS-330",
+      "price": 828000,
+      "url": "https://www.digimart.net/cat01/shop5047/DS10959178/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10958878",
+      "title": "Fender Custom Shop N1 1952 Telecaster NOS / Nocaster Blonde",
+      "price": 727100,
+      "url": "https://www.digimart.net/cat01/shop1580/DS10958878/",
       "keyword": "Fender"
-    },
-    {
-      "id": "DS10957116",
-      "title": "Fender Custom Shop 1951 Nocaster 2016 N-Blonde Relic w/Lollar Charlie Christian PU Mod EX+++ 3.32kg \"Amazing Jazz Tone\"",
-      "price": 448000,
-      "url": "https://www.digimart.net/cat01/shop5028/DS10957116/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10957109",
-      "title": "Gibson ES-125T 3/4 1957 Sunburst /Dogear P-90 PU×1 /Black Jacaranda FB w/Gibson Gigbag 1.87kg \"First Year\"",
-      "price": 298000,
-      "url": "https://www.digimart.net/cat01/shop5028/DS10957109/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10957107",
-      "title": "Gibson ES-225T 1957 Sunburst /Dogear P-90 PU×1 /Black Jacaranda FB w/Hard Case 2.64kg \"Vintage Jazz Tone\"",
-      "price": 398000,
-      "url": "https://www.digimart.net/cat01/shop5028/DS10957107/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10959166",
-      "title": "Fender American Vintage II 1957 Stratocaster",
-      "price": 238000,
-      "url": "https://www.digimart.net/cat01/shop3740/DS10959166/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10959165",
-      "title": "Gibson Hummingbird",
-      "price": 358000,
-      "url": "https://www.digimart.net/cat02/shop3740/DS10959165/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10959156",
-      "title": "Gibson Thunderbird IV Natural",
-      "price": 238000,
-      "url": "https://www.digimart.net/cat03/shop4943/DS10959156/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10957604",
-      "title": "Gibson Custom Shop【個体動画あり】【カスタムショップ】 J-200 Jr Vintage Sunburst【トラ目バック】",
-      "price": 645000,
-      "url": "https://www.digimart.net/cat02/shop5389/DS10957604/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10958904",
-      "title": "Gibson【1本限定】【マーフィーラボ】1942 Banner Southern Jumbo Mahogany Light Aged",
-      "price": 940000,
-      "url": "https://www.digimart.net/cat02/shop5389/DS10958904/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10958893",
-      "title": "Gibson Custom Shop【カスタムショップ】【マーフィーラボ】 1960s J-45 Ultra Light Aged",
-      "price": 698000,
-      "url": "https://www.digimart.net/cat02/shop5389/DS10958893/",
-      "keyword": "Gibson"
-    },
-    {
-      "id": "DS10957623",
-      "title": "Gibson【カスタムショップ】【マーフィーラボ】【劇鳴り個体】1933 L-00 Ebony Light Aged",
-      "price": 598000,
-      "url": "https://www.digimart.net/cat02/shop5389/DS10957623/",
-      "keyword": "Gibson"
     }
   ],
   "errors": [],
@@ -89,9 +47,9 @@
     "combined": {
       "product_ids": 105,
       "parsed": 105,
-      "qualifying": 68
+      "qualifying": 70
     }
   },
-  "collected": 68,
-  "seen_count": 9469
+  "collected": 70,
+  "seen_count": 9474
 }
