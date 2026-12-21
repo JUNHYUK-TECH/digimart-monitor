@@ -1,19 +1,83 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-12-20T22:36:05.760269+00:00",
-  "last_attempt_at": "2026-12-20T22:36:05.760269+00:00",
-  "last_success_at": "2026-12-20T22:36:05.760269+00:00",
+  "checked_at": "2026-12-21T02:21:44.550462+00:00",
+  "last_attempt_at": "2026-12-21T02:21:44.550462+00:00",
+  "last_success_at": "2026-12-21T02:21:44.550462+00:00",
   "baseline": false,
-  "new": [],
+  "new": [
+    {
+      "id": "DS10961706",
+      "title": "Fender American Vintage II 1973 Stratocaster / Olympic White [#V16911] [3.96kg]",
+      "price": 299800,
+      "url": "https://www.digimart.net/cat01/shop169/DS10961706/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10961704",
+      "title": "Fender Limited Edition American Cabronita Special / Black #US25095924 [3.41kg]",
+      "price": 253000,
+      "url": "https://www.digimart.net/cat01/shop169/DS10961704/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10961698",
+      "title": "Gibson Les Paul Junior Double Cutaway / Ebony #224060207",
+      "price": 198000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961698/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10961696",
+      "title": "Gibson Les Paul Standard '50s P90 Gold Top #221560083",
+      "price": 264000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961696/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10961693",
+      "title": "Gibson Custom Shop Dealer Select Japan Limited Run 1959 Les Paul Standard Reissue / Gloss Factory Burst #961885",
+      "price": 880000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961693/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10961692",
+      "title": "Fender Custom Shop Vintage Custom 1959 Stratocaster NOS Blue Ice Metallic #R139306",
+      "price": 528000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961692/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10961691",
+      "title": "Fender Custom Shop 1950s Telecaster Thinline Journeyman Relic / 2CS",
+      "price": 750000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961691/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10961690",
+      "title": "Fender Custom Shop 1964 Jaguar Journeyman Relic / Faded Aged Lake Placid Blue",
+      "price": 820000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961690/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10961689",
+      "title": "Fender Custom Shop INORAN Jazzmaster Desert Sand Team Built",
+      "price": 803000,
+      "url": "https://www.digimart.net/cat01/shop2040/DS10961689/",
+      "keyword": "Fender"
+    }
+  ],
   "errors": [],
   "counts": {
     "combined": {
       "product_ids": 105,
       "parsed": 105,
-      "qualifying": 66
+      "qualifying": 71
     }
   },
-  "collected": 66,
-  "seen_count": 9537
+  "collected": 71,
+  "seen_count": 9546
 }
