@@ -1,19 +1,55 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-12-22T22:12:27.545565+00:00",
-  "last_attempt_at": "2026-12-22T22:12:27.545565+00:00",
-  "last_success_at": "2026-12-22T22:12:27.545565+00:00",
+  "checked_at": "2026-12-23T02:37:54.968613+00:00",
+  "last_attempt_at": "2026-12-23T02:37:54.968613+00:00",
+  "last_success_at": "2026-12-23T02:37:54.968613+00:00",
   "baseline": false,
-  "new": [],
+  "new": [
+    {
+      "id": "DS10965975",
+      "title": "Gibson DOVE 1968年 プレイヤーズお買い得品 セール期間限定価格",
+      "price": 682000,
+      "url": "https://www.digimart.net/cat02/shop4682/DS10965975/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10965972",
+      "title": "Gibson【チョイ傷大特価】Les Paul Custom 70s / Ebony #225460149 [4.57kg]",
+      "price": 478500,
+      "url": "https://www.digimart.net/cat01/shop169/DS10965972/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10965911",
+      "title": "Paul Reed Smith(PRS)SE Standard 24-08 BLACK【島村楽器限定モデル】エレキギター",
+      "price": 138600,
+      "url": "https://www.digimart.net/cat01/shop5374/DS10965911/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10965910",
+      "title": "Paul Reed Smith(PRS)SE Custom24-08 Quilt Package Faded Blue【島村楽器限定モデル】SEカスタム24-08 キルト ブルー 青",
+      "price": 169400,
+      "url": "https://www.digimart.net/cat01/shop5374/DS10965910/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10965909",
+      "title": "Paul Reed Smith(PRS)SE Custom24 Quilt Package Teal Black【島村楽器限定モデル】SEカスタム24 キルト ティールブラック 緑",
+      "price": 161700,
+      "url": "https://www.digimart.net/cat01/shop5374/DS10965909/",
+      "keyword": "PRS"
+    }
+  ],
   "errors": [],
   "counts": {
     "combined": {
       "product_ids": 105,
       "parsed": 105,
-      "qualifying": 50
+      "qualifying": 45
     }
   },
-  "collected": 50,
-  "seen_count": 9759
+  "collected": 45,
+  "seen_count": 9764
 }
