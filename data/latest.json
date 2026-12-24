@@ -1,128 +1,450 @@
 {
   "status": "ok",
   "source": "jina_reader",
-  "checked_at": "2026-12-24T03:29:52.301609+00:00",
-  "last_attempt_at": "2026-12-24T03:29:52.301609+00:00",
-  "last_success_at": "2026-12-24T03:29:52.301609+00:00",
+  "checked_at": "2026-12-24T11:44:04.515698+00:00",
+  "last_attempt_at": "2026-12-24T11:44:04.515698+00:00",
+  "last_success_at": "2026-12-24T11:44:04.515698+00:00",
   "baseline": false,
   "new": [
     {
-      "id": "DS10968282",
-      "title": "Gibson Les Paul Custom 70s Ebony",
+      "id": "DS10966493",
+      "title": "Paul Reed Smith(PRS)SE Custom24 Faded Gray Black Burst 【現物画像】",
+      "price": 130680,
+      "url": "https://www.digimart.net/cat01/shop5176/DS10966493/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10966492",
+      "title": "Paul Reed Smith(PRS)SE Custom24 Quilt Ruby 【現物画像】",
+      "price": 140360,
+      "url": "https://www.digimart.net/cat01/shop5176/DS10966492/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10968619",
+      "title": "Paul Reed Smith(PRS)SE CUSTOM 24 Charcoal Natural 【現物画像】",
+      "price": 130680,
+      "url": "https://www.digimart.net/cat01/shop5176/DS10968619/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10969808",
+      "title": "Fender American Deluxe Telecaster Thinline Natural",
+      "price": 242000,
+      "url": "https://www.digimart.net/cat01/shop4984/DS10969808/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969924",
+      "title": "Gibson Les Paul Faded 2017 -Worn Brown- 2017年製 【軽量3.54kg!】",
+      "price": 168000,
+      "url": "https://www.digimart.net/cat01/shop38/DS10969924/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969920",
+      "title": "Fender American Professional II Telecaster Maple Fingerboard - 3-Color Sunburst -【3.61kg】【2021年製】",
+      "price": 178000,
+      "url": "https://www.digimart.net/cat01/shop26/DS10969920/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969916",
+      "title": "Gibson Hummingbird 1966",
+      "price": 798000,
+      "url": "https://www.digimart.net/cat02/shop5032/DS10969916/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969911",
+      "title": "Gibson Original Collection SG Standard '61 Stop Bar Vintage Cherry 【御茶ノ水本店FINEST GUITARS】",
+      "price": 247500,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969911/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969910",
+      "title": "Gibson Original Collection Les Paul Special Double Cutaway TV Yellow 【御茶ノ水本店FINEST GUITARS】",
+      "price": 242000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969910/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969909",
+      "title": "Gibson Original Collection Les Paul Custom 70s Ebony 【御茶ノ水本店FINEST GUITARS】",
       "price": 528000,
-      "url": "https://www.digimart.net/cat01/shop4978/DS10968282/",
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969909/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968246",
-      "title": "Fender【75周年記念モデル】American Professional II Telecaster®#US26028776≒3.47kg",
-      "price": 291500,
-      "url": "https://www.digimart.net/cat01/shop60/DS10968246/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10968232",
-      "title": "Fender Custom Shop【ブラックフライデーセール!】1964 Jaguar Journeyman Relic Faded Aged SHG ≒3.88kg【新品】",
-      "price": 820000,
-      "url": "https://www.digimart.net/cat01/shop60/DS10968232/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10968231",
-      "title": "Fender Custom Shop【2023年製】1964 Telecaster Relic -Natural Blonde- #CZ572872 ≒3.51kg",
-      "price": 598000,
-      "url": "https://www.digimart.net/cat01/shop60/DS10968231/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10968217",
-      "title": "Fender Custom Shop 1960 Stratocaster NOS Fiesta Red S.N CZ590317 ※打コンあり",
-      "price": 668800,
-      "url": "https://www.digimart.net/cat01/shop5331/DS10968217/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10968216",
-      "title": "Fender Custom Shop 1966 Stratocaster NOS Black S.N CZ592397",
-      "price": 710600,
-      "url": "https://www.digimart.net/cat01/shop5331/DS10968216/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10968215",
-      "title": "Fender Custom Shop 1962 Stratocaster Relic Aged Olympic White S.N CZ588822",
-      "price": 751300,
-      "url": "https://www.digimart.net/cat01/shop5331/DS10968215/",
-      "keyword": "Fender"
-    },
-    {
-      "id": "DS10968212",
-      "title": "Gibson Les Paul Standard '50s Mahogany Top (TV Yellow) 【S/N 210160103】 【特価】",
-      "price": 282700,
-      "url": "https://www.digimart.net/cat01/shop5331/DS10968212/",
+      "id": "DS10969908",
+      "title": "Gibson Original Collection Les Paul Custom 70s Ebony 【御茶ノ水本店FINEST GUITARS】",
+      "price": 528000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969908/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968211",
-      "title": "Gibson Les Paul Standard '50s (Tobacco Burst) 【S/N 212860205】 【特価】",
-      "price": 297000,
-      "url": "https://www.digimart.net/cat01/shop5331/DS10968211/",
+      "id": "DS10969907",
+      "title": "Gibson Custom Shop Dealer Select Historic Collection 1959 Les Paul Standard Reissue VOS Sunburst 【御茶ノ水本店FINEST G",
+      "price": 990000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969907/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968197",
-      "title": "Gibson Gibson Les Paul Custom w/ Ebony Fingerboard Gloss Ebony",
-      "price": 698500,
-      "url": "https://www.digimart.net/cat01/shop5156/DS10968197/",
+      "id": "DS10969904",
+      "title": "Gibson Custom Shop Dealer Select 1959 Les Paul Standard Reissue Torrefied Top VOS Factory Burst 【御茶ノ水本店FINEST GU",
+      "price": 926200,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969904/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968186",
-      "title": "Gibson Custom Shop 1959 Les Paul Standard Reissue VOS Green Lemon Fade SN. 962171",
-      "price": 957000,
-      "url": "https://www.digimart.net/cat01/shop4/DS10968186/",
+      "id": "DS10969899",
+      "title": "Paul Reed Smith(PRS)SE CE 24 Charcoal Burst エレキギター",
+      "price": 109384,
+      "url": "https://www.digimart.net/cat01/shop5355/DS10969899/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10968118",
+      "title": "Paul Reed Smith(PRS)SE Standard24-08 Tobbaco Sunburst 【現物画像】",
+      "price": 120032,
+      "url": "https://www.digimart.net/cat01/shop5176/DS10968118/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10969859",
+      "title": "Gibson Country Western 60s Original with HiFi DNA ~ Antique Natural~ #22596123 【G-CLUB TOKYO】",
+      "price": 477000,
+      "url": "https://www.digimart.net/cat02/shop35/DS10969859/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968177",
-      "title": "Fender FSR American Vintage II 1966 Jazzmaster 3A Flame MHC Black #V2554487【3.75kg/B級特価】",
-      "price": 412500,
-      "url": "https://www.digimart.net/cat01/shop175/DS10968177/",
+      "id": "DS10969858",
+      "title": "Fender Deluxe Jazz Bass V, Kazuki Arai Edition, Rosewood Fingerboard, Black【4.22kg】",
+      "price": 264000,
+      "url": "https://www.digimart.net/cat03/shop5283/DS10969858/",
       "keyword": "Fender"
     },
     {
-      "id": "DS10966172",
-      "title": "Gibson SG Standard Heritage Cherry SGスタンダード",
-      "price": 223300,
-      "url": "https://www.digimart.net/cat01/shop5446/DS10966172/",
+      "id": "DS10969668",
+      "title": "Fender Limited Edition American Vintage II 1963 Custom Telecaster Black ≒3.55kg #V2605126",
+      "price": 462000,
+      "url": "https://www.digimart.net/cat01/shop169/DS10969668/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969835",
+      "title": "Gibson【歳末セール】Les Paul Standard '50s -Heritage Cherry Sunburst- #230150150 【4.40kg】",
+      "price": 286000,
+      "url": "https://www.digimart.net/cat01/shop5452/DS10969835/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968084",
-      "title": "Gibson Custom Shop Nick Lucas Reissue (1999)",
+      "id": "DS10969834",
+      "title": "Fender 1996 American Vintage '62 Stratocaster -3-Color Sunburst- 【Refrets! 】【3.70kg】",
+      "price": 298000,
+      "url": "https://www.digimart.net/cat01/shop38/DS10969834/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969830",
+      "title": "Gibson Les Paul Studio -Ebony / Gold Hardware- 2000年製 【軽量3.82kg!】",
+      "price": 168000,
+      "url": "https://www.digimart.net/cat01/shop38/DS10969830/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969826",
+      "title": "Gibson 1981 ES-335 Dot Cherry 【渋谷店】",
+      "price": 550000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969826/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969825",
+      "title": "Gibson【2ND品】Les Paul Standard '60s Iced Tea #206860203 [4.60kg]",
+      "price": 275000,
+      "url": "https://www.digimart.net/cat01/shop5452/DS10969825/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969807",
+      "title": "Fender LTD American Professional Classic Stratocaster featuring the Fender Silent System Daphne Blue",
+      "price": 258500,
+      "url": "https://www.digimart.net/cat01/shop4540/DS10969807/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969803",
+      "title": "Gibson Les Paul Special TV Yellow レスポールスペシャル",
+      "price": 225500,
+      "url": "https://www.digimart.net/cat01/shop5470/DS10969803/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969791",
+      "title": "Gibson Les Paul Custom 70s Ebony s/n 228660359【4.44kg】【G-CLUB SHIBUYA】",
+      "price": 528000,
+      "url": "https://www.digimart.net/cat01/shop60/DS10969791/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969518",
+      "title": "Fender Limited Edition American Vintage II 1963 Custom Telecaster Black ≒3.67kg #V2605328",
+      "price": 462000,
+      "url": "https://www.digimart.net/cat01/shop169/DS10969518/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969650",
+      "title": "Paul Reed Smith(PRS)SE Custom 24 Quilt Package Charcoal Purple Burst 【3.44kg】【現物画像】【金利0%対象】",
+      "price": 154880,
+      "url": "https://www.digimart.net/cat01/shop5380/DS10969650/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10969745",
+      "title": "Paul Reed Smith(PRS)SE Custom 24 Quilt Package Charcoal Blue Burst 【3.42kg】【現物画像】【金利0%対象】",
+      "price": 154880,
+      "url": "https://www.digimart.net/cat01/shop5380/DS10969745/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10968017",
+      "title": "Fender Custom Shop 1966 Jazz BassClosset Classic 2014年製",
+      "price": 698000,
+      "url": "https://www.digimart.net/cat03/shop5155/DS10968017/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969159",
+      "title": "Gibson Les Paul Classic GT",
       "price": 330000,
-      "url": "https://www.digimart.net/cat02/shop48/DS10968084/",
+      "url": "https://www.digimart.net/cat01/shop3040/DS10969159/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968076",
-      "title": "Gibson【中古】 エレキギター Gibson SG Special '70s Tribute Satin Vintage Sunburst Mod. 2012年製",
-      "price": 148000,
-      "url": "https://www.digimart.net/cat01/shop1000/DS10968076/",
+      "id": "DS10969741",
+      "title": "Gibson J-45 Standard with HiFi DNA ~Vintage Sunburst~ #23016072 【G-CLUB TOKYO】",
+      "price": 381700,
+      "url": "https://www.digimart.net/cat02/shop35/DS10969741/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10968075",
-      "title": "Gibson Custom Shop【中古】 Custom Shop CS-336 Figured Vintage Sunburst 2020年製",
-      "price": 468000,
-      "url": "https://www.digimart.net/cat01/shop1000/DS10968075/",
+      "id": "DS10969738",
+      "title": "Gibson ES-125 '55",
+      "price": 484000,
+      "url": "https://www.digimart.net/cat01/shop70/DS10969738/",
       "keyword": "Gibson"
     },
     {
-      "id": "DS10967944",
-      "title": "Gibson Les Paul Classic Limited Edition Wine Red 2008年製です",
-      "price": 260000,
-      "url": "https://www.digimart.net/cat01/shop4950/DS10967944/",
+      "id": "DS10969728",
+      "title": "Gibson SG Standard 61 Vintage Cherry 《特典付き》 [3.03kg]【229660311】【池袋店】",
+      "price": 247500,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969728/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969727",
+      "title": "Gibson Les Paul Special Double Cutaway TV Yellow《特典付き》 [3.61kg]【229560161】【池袋店】",
+      "price": 242000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969727/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969726",
+      "title": "Gibson Les Paul Custom 70s Ebony《特典付き》 [4.28kg]【229560175】【池袋店】",
+      "price": 528000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969726/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969725",
+      "title": "Fender American Professional Telecaster Maple Natural《特典付き》 [3.86kg]【US26060139】【池袋店】",
+      "price": 319000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969725/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969724",
+      "title": "Fender American Professional Stratocaster Rosewood Olympic White《特典付き》 [3.67kg]【池袋店】",
+      "price": 302500,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969724/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969719",
+      "title": "PRS SE John Mayer Signature SE Silver Sky Piano Black [3.41kg]【CTIF053854】【池袋店】",
+      "price": 136875,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969719/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10969664",
+      "title": "Gibson SG Standard '61 Stop Bar Vintage Cherry",
+      "price": 249700,
+      "url": "https://www.digimart.net/cat01/shop2340/DS10969664/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969660",
+      "title": "Fender【4.35kg】Deluxe Jazz Bass V Kazuki Arai Edition 5弦ベース King Gnu 新井和輝 エレキベース",
+      "price": 264000,
+      "url": "https://www.digimart.net/cat03/shop5257/DS10969660/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969657",
+      "title": "Gibson Southern Jumbo 40s Original #23166074 【無金利OK】【Dr.Sound】",
+      "price": 477000,
+      "url": "https://www.digimart.net/cat02/shop172/DS10969657/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969644",
+      "title": "CLAVIA Nord Electro 7 HP 【即納可能・送料無料】",
+      "price": 539000,
+      "url": "https://www.digimart.net/cat06/shop5397/DS10969644/",
+      "keyword": "Nord"
+    },
+    {
+      "id": "DS10969638",
+      "title": "CLAVIA Nord Electro 7 73 【新世代Nord Electro・73鍵モデル】【即納可能】",
+      "price": 484000,
+      "url": "https://www.digimart.net/cat06/shop5397/DS10969638/",
+      "keyword": "Nord"
+    },
+    {
+      "id": "DS10969635",
+      "title": "Gibson【新仕様!】Hummingbird Standard VCS #23096050【無金利キャンペーン】",
+      "price": 477000,
+      "url": "https://www.digimart.net/cat02/shop5452/DS10969635/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969631",
+      "title": "CLAVIA Nord Electro 7 61 【新世代Nord Electro・61鍵モデル】【即納可能】",
+      "price": 440000,
+      "url": "https://www.digimart.net/cat06/shop5397/DS10969631/",
+      "keyword": "Nord"
+    },
+    {
+      "id": "DS10969628",
+      "title": "Gibson【2026年新仕様個体!】J-45Standard Heritage Cherry Sunburst #23076094",
+      "price": 381700,
+      "url": "https://www.digimart.net/cat02/shop5452/DS10969628/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969609",
+      "title": "Gibson 1960s J-45 Original Ebony ≪S/N:21336092≫ 【心斎橋店】",
+      "price": 357500,
+      "url": "https://www.digimart.net/cat02/shop1484/DS10969609/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969606",
+      "title": "Gibson Historic Collection 1942 Banner J-45 Vintage Sunburst ≪S/N:22636022≫ 【心斎橋店】",
+      "price": 660000,
+      "url": "https://www.digimart.net/cat02/shop1484/DS10969606/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969497",
+      "title": "Paul Reed Smith(PRS)McCARTY HOLLOW 1 VIOLIN AMBER",
+      "price": 495000,
+      "url": "https://www.digimart.net/cat01/shop5018/DS10969497/",
+      "keyword": "PRS"
+    },
+    {
+      "id": "DS10969523",
+      "title": "Fender【無金利】75th Anniversary American Professional II Custom Telecaster#26022695【3.63kg】",
+      "price": 467500,
+      "url": "https://www.digimart.net/cat01/shop60/DS10969523/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10969514",
+      "title": "Gibson SG DES Ghost Burst 【Prototype】",
+      "price": 440000,
+      "url": "https://www.digimart.net/cat01/shop2340/DS10969514/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969441",
+      "title": "Fender American Vintage '52 Telecaster -Butterscotch Blonde-【中古品】【1989年製】",
+      "price": 275000,
+      "url": "https://www.digimart.net/cat01/shop5452/DS10969441/",
+      "keyword": "Fender"
+    },
+    {
+      "id": "DS10968700",
+      "title": "James Tyler JTG MK1 -Blue Milky Way-【3.70kg】",
+      "price": 396000,
+      "url": "https://www.digimart.net/cat01/shop170/DS10968700/",
+      "keyword": "Tyler"
+    },
+    {
+      "id": "DS10968660",
+      "title": "Gibson【解説・試奏動画】1989 Les Paul Custom Alpine White",
+      "price": 548000,
+      "url": "https://www.digimart.net/cat01/shop5395/DS10968660/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10964547",
+      "title": "Gibson Custom Shop 2015 True Historic 1954 Les Paul Goldtop Reissue Vintage Gloss Vintage Antique Gold",
+      "price": 798000,
+      "url": "https://www.digimart.net/cat01/shop5395/DS10964547/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969436",
+      "title": "Gibson【USED】 ES-339 Cherry 2011年製 [3.32kg] 【G-CLUB TOKYO】",
+      "price": 297000,
+      "url": "https://www.digimart.net/cat01/shop35/DS10969436/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969405",
+      "title": "Gibson Kazuyoshi Saito J-160E KS 斉藤和義さんモデル セール期間限定価格",
+      "price": 498000,
+      "url": "https://www.digimart.net/cat02/shop4682/DS10969405/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969406",
+      "title": "Gibson Original Collection Les Paul Special Double Cutaway TV Yellow 【御茶ノ水本店FINEST GUITARS】",
+      "price": 242000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969406/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969403",
+      "title": "Gibson Original Collection Custom Color Series ES-335 Spearmint 【御茶ノ水本店FINEST GUITARS】",
+      "price": 429000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969403/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969345",
+      "title": "Gibson Custom Shop Dealer Select Historic Collection 1959 Les Paul Standard Reissue VOS Sunburst 【御茶ノ水本店FINEST G",
+      "price": 990000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969345/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969343",
+      "title": "Gibson Custom Shop Dealer Select Historic Collection 1959 Les Paul Standard Reissue VOS Sunburst 【御茶ノ水本店FINEST G",
+      "price": 990000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969343/",
+      "keyword": "Gibson"
+    },
+    {
+      "id": "DS10969342",
+      "title": "Gibson Custom Shop Dealer Select Historic Collection 1959 Les Paul Standard Reissue VOS Sunburst 【御茶ノ水本店FINEST G",
+      "price": 990000,
+      "url": "https://www.digimart.net/cat01/shop1484/DS10969342/",
       "keyword": "Gibson"
     }
   ],
@@ -131,9 +453,9 @@
     "combined": {
       "product_ids": 105,
       "parsed": 105,
-      "qualifying": 64
+      "qualifying": 66
     }
   },
-  "collected": 64,
-  "seen_count": 9864
+  "collected": 66,
+  "seen_count": 9927
 }
